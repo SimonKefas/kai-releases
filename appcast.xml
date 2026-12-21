@@ -3,13 +3,22 @@
     <channel>
         <title>Kai</title>
         <item>
+            <title>3.7.0</title>
+            <pubDate>Mon, 21 Dec 2026 01:23:59 +0100</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>3.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.7.0/Kai-3.7.0.zip" length="24344084" type="application/octet-stream" sparkle:edSignature="/Xz7oYS4EP00THkUsWMJwjr0FtCE29zU73R2j7MZ6oF5IP42W11cgObh0CqCN4RjDTy9CiAE0VNgA7gIcXVSDA=="/>
+        </item>
+        <item>
             <title>3.6.0</title>
             <pubDate>Sat, 12 Dec 2026 17:48:32 +0100</pubDate>
             <sparkle:version>121</sparkle:version>
             <sparkle:shortVersionString>3.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.6.0/Kai-3.6.0.zip" length="24284483" type="application/octet-stream" sparkle:edSignature="u2RklWn80unEiCqRdpJNO72LD7KuiMtCHyp9dKRE3AqcBAk2A4zEyS2NnpT21H6QJ1PxMef0dYOxlWRCWZNkBQ=="/>
+            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.7.0/Kai-3.6.0.zip" length="24284483" type="application/octet-stream" sparkle:edSignature="u2RklWn80unEiCqRdpJNO72LD7KuiMtCHyp9dKRE3AqcBAk2A4zEyS2NnpT21H6QJ1PxMef0dYOxlWRCWZNkBQ=="/>
         </item>
         <item>
             <title>3.5.1</title>
@@ -18,16 +27,7 @@
             <sparkle:shortVersionString>3.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.6.0/Kai-3.5.1.zip" length="23380545" type="application/octet-stream" sparkle:edSignature="sbKvd5YMcOBhHaLzRa1c/SPbdbb1+fGbL9mjHsuT/AoTr32UISecSBoB2B53SMfAyrGQ4Gz000vTeQgwR/1HBw=="/>
-        </item>
-        <item>
-            <title>3.5.0</title>
-            <pubDate>Fri, 20 Nov 2026 03:07:15 +0100</pubDate>
-            <sparkle:version>119</sparkle:version>
-            <sparkle:shortVersionString>3.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.6.0/Kai-3.5.0.zip" length="23334867" type="application/octet-stream" sparkle:edSignature="EXnyT5r7VYPgZZtN7v2Bepv0HwLZ/jUVI1+BQXUs6NYLRjLvrcO9IrUg3gvU63/MkiWW3Oi49s+r2HDGoTxUDQ=="/>
+            <enclosure url="https://github.com/SimonKefas/kai-releases/releases/download/v3.7.0/Kai-3.5.1.zip" length="23380545" type="application/octet-stream" sparkle:edSignature="sbKvd5YMcOBhHaLzRa1c/SPbdbb1+fGbL9mjHsuT/AoTr32UISecSBoB2B53SMfAyrGQ4Gz000vTeQgwR/1HBw=="/>
         </item>
     </channel>
 </rss>
